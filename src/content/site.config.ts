@@ -36,7 +36,7 @@ export const siteConfig = {
     },
     phones: ['8420098162', '7549855755'],
     primaryPhone: '+918420098162',
-    email: 'info@ijmaschool.com',
+    email: 'ijmaims2022@gmail.com',
     hours: 'Mon - Sat: 8:30 AM - 3:30 PM',
     mapEmbedUrl:
       'https://maps.google.com/maps?q=22.537651521277105,88.38174334871343&hl=en&z=17&output=embed',
