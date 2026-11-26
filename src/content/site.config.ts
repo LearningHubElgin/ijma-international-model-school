@@ -119,6 +119,7 @@ export const siteConfig = {
         { label: 'Art, Maths & Science Exhibitions', href: '/campus-life#exhibitions' },
         { label: 'Parent-Teacher Orientation (PTM)', href: '/campus-life#ptm' },
         { label: 'National Education Day Celebrations', href: '/campus-life#events' },
+        { label: 'General Rules', href: '/campus-life/general-rules' },
       ],
     },
     { label: 'Vlogs', href: '/vlogs' },
@@ -652,6 +653,99 @@ export const siteConfig = {
     placeholder: 'Enter your email address...',
     buttonText: 'Subscribe',
   },
+
+  generalRules: [
+    {
+      number: 1,
+      category: 'Discipline & Punctuality',
+      text: 'Special attention is given to ensure high standard of education. Parents are requested to co-operate with the school authorities in maintaining order and discipline by insisting on regular attendance and punctuality from their children.',
+    },
+    {
+      number: 2,
+      category: 'Uniform & Assembly',
+      text: 'Attendance in assembly is compulsory for all. Pupils must be in full uniform according to the curriculum. Uniform must be neat and tidy.',
+    },
+    {
+      number: 3,
+      category: 'Attendance & Leave',
+      text: 'Pupils who have been absent from class more than 3 days must bring a letter from the parents stating the cause of absence in the space provided in this diary.',
+    },
+    {
+      number: 4,
+      category: 'Attendance & Leave',
+      text: "The child's name will be struck off the roll, if he/she is absent for more than 3 months.",
+    },
+    {
+      number: 5,
+      category: 'Examinations',
+      text: '80% attendance is compulsory to appear for the Annual Examination.',
+    },
+    {
+      number: 6,
+      category: 'Health & Safety',
+      text: 'Parents should inform the school authorities if their child is suffering from any serious illness, chronic ailment.',
+    },
+    {
+      number: 7,
+      category: 'Parent Communication',
+      text: 'Parents are requested to notify the Teacher-In-Charge/Administrator of change of address or telephone number, within 3 days.',
+    },
+    {
+      number: 8,
+      category: 'Parent Communication',
+      text: 'Parents are requested to check the Diary daily.',
+    },
+    {
+      number: 9,
+      category: 'Activities & Preparation',
+      text: 'Parents are requested to prepare their children for all the activities.',
+    },
+    {
+      number: 10,
+      category: 'Campus Security & ID',
+      text: 'An identity card with a photograph of the student in school uniform must be presented to every person collecting their wards from school.',
+    },
+    {
+      number: 11,
+      category: 'Campus Security & ID',
+      text: 'Pupils must put their Identity Cards daily.',
+    },
+    {
+      number: 12,
+      category: 'Uniform & Grooming',
+      text: 'Children are forbidden to wear jewellery, put mehndi, nail polish or apply hair colour in school.',
+    },
+    {
+      number: 13,
+      category: 'Conduct & Etiquette',
+      text: 'No gifts are allowed on birthdays.',
+    },
+    {
+      number: 14,
+      category: 'School Property',
+      text: 'Damage to school property by pupils will be chargeable to parents/guardians.',
+    },
+    {
+      number: 15,
+      category: 'Cleanliness',
+      text: 'Pupils are responsible for maintaining a clean environment in school.',
+    },
+    {
+      number: 16,
+      category: 'Conduct & Etiquette',
+      text: 'Parents/Guardians are not allowed to gift anything to the teachers.',
+    },
+    {
+      number: 17,
+      category: 'Campus Security & ID',
+      text: 'Mobile phones are prohibited in the school premises.',
+    },
+    {
+      number: 18,
+      category: 'Parent Communication',
+      text: 'Parents need to sign the report card and attend the PTM when requested.',
+    },
+  ],
 
   footer: {
     about:

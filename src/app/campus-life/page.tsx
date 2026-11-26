@@ -20,6 +20,7 @@ import {
   CheckCircle2,
   Video,
   ArrowRight,
+  ShieldCheck,
 } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -208,6 +209,56 @@ export default function CampusLifePage() {
                 </div>
               );
             })}
+          </div>
+
+          {/* General Rules Preview Section */}
+          <div
+            id="general-rules"
+            className="mt-20 pt-14 border-t border-gray-100"
+          >
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+              <div className="space-y-2">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-bold text-[#0A5C36]">
+                  <ShieldCheck className="w-4 h-4" />
+                  <span>Discipline & Code of Conduct</span>
+                </div>
+                <h3 className="text-2xl sm:text-3xl font-bold text-black">
+                  General Rules for Students & Parents
+                </h3>
+                <p className="text-body text-sm sm:text-base max-w-2xl">
+                  Key attendance, uniform, identity card, safety, and parent-school guidelines designed to uphold high academic and moral standards.
+                </p>
+              </div>
+              <Button
+                variant="primary"
+                href="/campus-life/general-rules"
+                className="self-start md:self-auto flex-shrink-0"
+              >
+                <span>View All {siteConfig.generalRules.length} General Rules</span>
+                <ArrowRight className="w-4 h-4 ml-2" />
+              </Button>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5">
+              {siteConfig.generalRules.slice(0, 6).map((rule) => (
+                <div
+                  key={rule.number}
+                  className="bg-[#F8FAF9] rounded-2xl p-4 sm:p-5 border border-emerald-100 flex items-start gap-3"
+                >
+                  <span className="w-8 h-8 rounded-lg bg-[#0A5C36] text-white font-bold text-xs flex items-center justify-center flex-shrink-0">
+                    {String(rule.number).padStart(2, '0')}
+                  </span>
+                  <div className="min-w-0">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#0a6375] block mb-1">
+                      {rule.category}
+                    </span>
+                    <p className="text-xs sm:text-sm text-gray-700 leading-relaxed line-clamp-4">
+                      {rule.text}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Quick CTA to Video Showcase & Gallery */}
