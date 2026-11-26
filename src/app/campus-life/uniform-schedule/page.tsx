@@ -71,7 +71,7 @@ export default function UniformSchedulePage() {
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#86EFAC] block">
                       Dress Code
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-bold">BOYS</h3>
+                    <h3 className="text-xl sm:text-2xl font-bold text-white">BOYS</h3>
                   </div>
                 </div>
                 <p className="text-sm sm:text-base text-emerald-50 font-medium leading-relaxed bg-white/10 rounded-2xl px-4 py-3 border border-white/10">
@@ -89,7 +89,7 @@ export default function UniformSchedulePage() {
                     <span className="text-[11px] font-bold uppercase tracking-wider text-teal-200 block">
                       Dress Code
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-bold">GIRLS</h3>
+                    <h3 className="text-xl sm:text-2xl font-bold text-white">GIRLS</h3>
                   </div>
                 </div>
                 <p className="text-sm sm:text-base text-teal-50 font-medium leading-relaxed bg-white/10 rounded-2xl px-4 py-3 border border-white/10">
