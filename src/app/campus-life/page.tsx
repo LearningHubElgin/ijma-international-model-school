@@ -259,6 +259,26 @@ export default function CampusLifePage() {
                 </div>
               ))}
             </div>
+
+            {/* Uniform, Age & Schedule Banner */}
+            <div className="mt-8 p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h4 className="text-base sm:text-lg font-bold text-black">
+                  School Uniform, Age Group Criteria & Daily Schedule
+                </h4>
+                <p className="text-xs sm:text-sm text-gray-600 mt-0.5">
+                  View official Boys & Girls uniform details, Nursery–Class XII age criteria, and daily & Friday school timings.
+                </p>
+              </div>
+              <Button
+                variant="primary"
+                href="/campus-life/uniform-schedule"
+                className="self-start sm:self-auto flex-shrink-0"
+              >
+                <span>View Uniform & Schedule</span>
+                <ArrowRight className="w-4 h-4 ml-2" />
+              </Button>
+            </div>
           </div>
 
           {/* Quick CTA to Video Showcase & Gallery */}

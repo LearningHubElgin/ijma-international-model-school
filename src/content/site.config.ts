@@ -120,6 +120,7 @@ export const siteConfig = {
         { label: 'Parent-Teacher Orientation (PTM)', href: '/campus-life#ptm' },
         { label: 'National Education Day Celebrations', href: '/campus-life#events' },
         { label: 'General Rules', href: '/campus-life/general-rules' },
+        { label: 'Uniform, Age & Schedule', href: '/campus-life/uniform-schedule' },
       ],
     },
     { label: 'Vlogs', href: '/vlogs' },
@@ -746,6 +747,42 @@ export const siteConfig = {
       text: 'Parents need to sign the report card and attend the PTM when requested.',
     },
   ],
+
+  uniformAndSchedule: {
+    uniform: {
+      note: 'School uniform is available at school office so that a matching dress material can be ensured for all the students.',
+      boys: 'Full sleeve shirt and full Pant',
+      girls: 'Full Sleeve Shalwar Suits and Scarf',
+    },
+    ageGroups: [
+      { className: 'Nursery', age: '3+' },
+      { className: 'LKG', age: '4+' },
+      { className: 'UKG', age: '5+' },
+      { className: 'Class I', age: '6+' },
+      { className: 'Class II', age: '7+' },
+      { className: 'Class III', age: '8+' },
+      { className: 'Class IV', age: '9+' },
+      { className: 'Class V', age: '10+' },
+      { className: 'Class VI', age: '11+' },
+      { className: 'Class VII', age: '12+' },
+      { className: 'Class VIII', age: '13+' },
+      { className: 'Class IX', age: '14+' },
+      { className: 'Class X', age: '15+' },
+      { className: 'Class XI', age: '16+' },
+      { className: 'Class XII', age: '17+' },
+    ],
+    schedule: [
+      { className: 'PLAY HOUSE', timing: '9.00 am to 11.00 am' },
+      { className: 'NURSERY', timing: '8.00 am to 11.25 am' },
+      { className: 'LKG', timing: '8.00 am to 12.10 pm' },
+      { className: 'UKG', timing: '8.00 am to 12.40 pm' },
+      { className: 'CLASS 1 & ABOVE', timing: '8.00 am to 01.25 pm' },
+    ],
+    fridaySchedule: {
+      className: 'CLASS LKG TO CLASS IV',
+      timing: '8.00 am to 12.00 noon',
+    },
+  },
 
   footer: {
     about:
