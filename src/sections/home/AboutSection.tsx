@@ -164,31 +164,8 @@ export function AboutSection() {
           </Reveal>
         </div>
 
-        {/* Continuous Teal Scalloped Wave Loop across full container width with toddler playing on right */}
-        <div className="mt-8 sm:mt-10 relative w-full h-[36px] flex items-center">
-          <svg
-            className="w-full h-[26px] pointer-events-none select-none"
-            aria-hidden="true"
-          >
-            <defs>
-              <pattern
-                id="scallopWave"
-                width="30"
-                height="26"
-                patternUnits="userSpaceOnUse"
-              >
-                <path
-                  d="M 0 19 C 5 19, 7 3, 15 3 C 23 3, 25 19, 30 19"
-                  fill="none"
-                  stroke="#0a6375"
-                  strokeWidth="2.5"
-                  strokeLinecap="round"
-                />
-              </pattern>
-            </defs>
-            <rect width="100%" height="26" fill="url(#scallopWave)" />
-          </svg>
-
+        {/* Bottom spacing & right-side decorative student image */}
+        <div className="mt-6 sm:mt-8 relative w-full flex items-center">
           {/* Toddler Boy Sitting Playing with Blocks on Right Side of Divider */}
           <div className="absolute right-0 sm:right-4 lg:right-8 -top-16 sm:-top-20 lg:-top-24 w-32 sm:w-40 lg:w-48 h-32 sm:h-40 lg:h-48 pointer-events-none z-20">
             <Image
