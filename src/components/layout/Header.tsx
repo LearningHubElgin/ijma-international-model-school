@@ -39,8 +39,8 @@ export function Header() {
         <Container size="wide">
           <div className="flex items-center justify-between">
             {/* Official IJMA Crest & Typography */}
-            <Link href="/" className="relative flex-shrink-0 flex items-center gap-2 sm:gap-2.5 group">
-              <div className="relative w-[44px] h-[44px] sm:w-[50px] sm:h-[50px] md:w-[54px] md:h-[54px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <Link href="/" className="relative flex-shrink-0 flex items-center gap-2.5 sm:gap-3.5 group">
+              <div className="relative w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[70px] md:h-[70px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src={siteConfig.school.logo}
                   alt={siteConfig.school.fullName}
@@ -50,20 +50,20 @@ export function Header() {
                 />
               </div>
               <div className="flex flex-col justify-center text-left">
-                <span className="text-[10px] sm:text-[11px] font-bold text-[#0A5C36] tracking-wide leading-none mb-0.5">
+                <span className="text-[11px] sm:text-[12.5px] md:text-[14px] font-bold text-[#0A5C36] tracking-wide leading-none mb-0.5">
                   {siteConfig.school.urduName}
                 </span>
-                <span className="text-[12px] sm:text-[13.5px] md:text-[15px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors">
+                <span className="text-[14px] sm:text-[16px] md:text-[18px] xl:text-[20px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors">
                   IJMA INTERNATIONAL MODEL SCHOOL
                 </span>
-                <span className="text-[9px] sm:text-[9.5px] md:text-[10px] text-[#F5A623] font-bold tracking-wider uppercase leading-tight mt-0.5">
+                <span className="text-[9.5px] sm:text-[10.5px] md:text-[11px] text-[#F5A623] font-bold tracking-wider uppercase leading-tight mt-0.5">
                   TOPSIA, KOLKATA • ENGLISH MEDIUM CBSE
                 </span>
               </div>
             </Link>
 
             {/* Desktop Navigation - Proportional, Sleek & Modern */}
-            <nav className="hidden lg:flex items-center space-x-1 xl:space-x-1.5" aria-label="Main Navigation">
+            <nav className="hidden lg:flex items-center space-x-0.5 xl:space-x-1" aria-label="Main Navigation">
               {siteConfig.navigation.map((item) => {
                 const isActive =
                   item.href === '/'
@@ -82,7 +82,7 @@ export function Header() {
                   >
                     <Link
                       href={item.href}
-                      className={`inline-flex items-center px-2.5 xl:px-3 py-1.5 rounded-full text-[13.5px] xl:text-[14.5px] font-bold whitespace-nowrap transition-all duration-200 ${
+                      className={`inline-flex items-center px-2 xl:px-2.5 py-1.5 rounded-full text-[13px] xl:text-[14px] font-bold whitespace-nowrap transition-all duration-200 ${
                         isActive
                           ? 'text-[#0A5C36] bg-emerald-50 border border-emerald-200/60 shadow-xs'
                           : isHovered
@@ -194,7 +194,7 @@ export function Header() {
               <button
                 type="button"
                 onClick={() => setEnquireModalOpen(true)}
-                className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#0A5C36] hover:bg-[#10B981] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer hover:scale-105"
+                className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#0A5C36] hover:bg-[#10B981] text-white font-bold text-xs sm:text-sm tracking-wide whitespace-nowrap transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer hover:scale-105"
               >
                 Enquire Now
               </button>

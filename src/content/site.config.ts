@@ -34,8 +34,8 @@ export const siteConfig = {
       lat: 22.537651521277105,
       lng: 88.38174334871343,
     },
-    phones: ['+91 99038 98162', '09903898162'],
-    primaryPhone: '+919903898162',
+    phones: ['8420098162', '7549855755'],
+    primaryPhone: '+918420098162',
     email: 'info@ijmaschool.com',
     hours: 'Mon - Sat: 8:30 AM - 3:30 PM',
     mapEmbedUrl:
