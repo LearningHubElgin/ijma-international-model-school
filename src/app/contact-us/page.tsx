@@ -22,6 +22,7 @@ import {
   Facebook,
   Instagram,
   Youtube,
+  MessageCircle,
 } from 'lucide-react';
 
 const contactSchema = z.object({
@@ -38,6 +39,7 @@ export default function ContactUsPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [whatsappUrl, setWhatsappUrl] = useState<string>('');
 
   const {
     register,
@@ -48,13 +50,27 @@ export default function ContactUsPage() {
     resolver: zodResolver(contactSchema),
   });
 
-  const onSubmit = async (data: ContactFormData) => {
+  const onSubmit = (data: ContactFormData) => {
     setIsSubmitting(true);
     setErrorMessage(null);
 
     try {
-      // Pure frontend submission - no backend dependency
-      await new Promise((resolve) => setTimeout(resolve, 600));
+      const whatsappNumber = siteConfig.contact.primaryPhone.replace(/\D/g, '');
+      const messageLines = [
+        `*New Contact Message - ${siteConfig.school.name}*`,
+        '',
+        `*Name:* ${data.name}`,
+        `*Email:* ${data.email}`,
+        `*Contact Number:* ${data.phone?.trim() ? data.phone.trim() : 'N/A'}`,
+        `*Class / Programme:* ${data.programme}`,
+        `*Message:* ${data.message?.trim() ? data.message.trim() : 'N/A'}`,
+      ];
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+        messageLines.join('\n')
+      )}`;
+
+      setWhatsappUrl(url);
+      window.open(url, '_blank', 'noopener,noreferrer');
       setIsSuccess(true);
       reset();
     } catch {
@@ -94,10 +110,27 @@ export default function ContactUsPage() {
                   </div>
                   <h3 className="text-2xl font-bold text-black">Message Sent!</h3>
                   <p className="text-body text-sm max-w-sm mx-auto">
-                    Thank you for reaching out to {siteConfig.school.fullName}. A counselor will contact you shortly.
+                    Your message details for {siteConfig.school.fullName} are ready in WhatsApp. A counselor will contact you shortly.
                   </p>
-                  <div className="pt-2">
-                    <Button variant="primary" onClick={() => setIsSuccess(false)}>
+                  <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                    {whatsappUrl && (
+                      <a
+                        href={whatsappUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe57] text-white font-bold text-sm shadow-md transition-all"
+                      >
+                        <MessageCircle className="w-4 h-4" />
+                        <span>Open WhatsApp</span>
+                      </a>
+                    )}
+                    <Button
+                      variant="primary"
+                      onClick={() => {
+                        setIsSuccess(false);
+                        setWhatsappUrl('');
+                      }}
+                    >
                       Send Another Message
                     </Button>
                   </div>
