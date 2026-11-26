@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
-import { X, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
+import { X, CheckCircle2, AlertCircle, Loader2, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/content/site.config';
 import { Button } from '@/components/ui/Button';
 
@@ -29,6 +29,7 @@ export function EnquireModal({ isOpen, onClose, defaultProgramme }: EnquireModal
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [whatsappUrl, setWhatsappUrl] = useState<string>('');
 
   const {
     register,
@@ -42,13 +43,27 @@ export function EnquireModal({ isOpen, onClose, defaultProgramme }: EnquireModal
     },
   });
 
-  const onSubmit = async (data: EnquiryFormData) => {
+  const onSubmit = (data: EnquiryFormData) => {
     setIsSubmitting(true);
     setErrorMessage(null);
 
     try {
-      // Pure frontend submission - no backend dependency
-      await new Promise((resolve) => setTimeout(resolve, 600));
+      const whatsappNumber = siteConfig.contact.primaryPhone.replace(/\D/g, '');
+      const messageLines = [
+        `*New Admission Enquiry - ${siteConfig.school.name}*`,
+        '',
+        `*Parent Name:* ${data.parentName}`,
+        `*Phone:* ${data.phone}`,
+        `*Email:* ${data.email}`,
+        `*Programme:* ${data.programme}`,
+        `*Message:* ${data.message?.trim() ? data.message.trim() : 'N/A'}`,
+      ];
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+        messageLines.join('\n')
+      )}`;
+
+      setWhatsappUrl(url);
+      window.open(url, '_blank', 'noopener,noreferrer');
       setIsSuccess(true);
       reset();
     } catch {
@@ -61,6 +76,7 @@ export function EnquireModal({ isOpen, onClose, defaultProgramme }: EnquireModal
   const handleClose = () => {
     setIsSuccess(false);
     setErrorMessage(null);
+    setWhatsappUrl('');
     onClose();
   };
 
@@ -104,9 +120,20 @@ export function EnquireModal({ isOpen, onClose, defaultProgramme }: EnquireModal
                 </div>
                 <h3 className="text-2xl font-bold text-black">Thank You!</h3>
                 <p className="text-body text-sm sm:text-base leading-relaxed max-w-sm mx-auto">
-                  We have received your enquiry for {siteConfig.school.name}. Our admissions counselor will contact you shortly.
+                  Your enquiry details for {siteConfig.school.name} are ready in WhatsApp. Our admissions counselor will reply shortly.
                 </p>
-                <div className="pt-4">
+                <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+                  {whatsappUrl && (
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe57] text-white font-bold text-sm shadow-md transition-all"
+                    >
+                      <MessageCircle className="w-4 h-4" />
+                      <span>Open WhatsApp</span>
+                    </a>
+                  )}
                   <Button variant="primary" onClick={handleClose}>
                     Done
                   </Button>
