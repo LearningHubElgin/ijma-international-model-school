@@ -77,23 +77,23 @@ export function Footer() {
               </p>
             </div>
 
-            <div className="w-full md:w-auto flex-1 max-w-md">
+            <div className="w-full md:w-[430px] lg:w-[460px] flex-shrink-0">
               {newsletterSuccess ? (
-                <div className="flex items-center gap-2 bg-emerald-800/80 border border-emerald-400 px-5 py-3 rounded-pill text-white text-sm">
+                <div className="flex items-center gap-2 bg-emerald-800/80 border border-emerald-400 px-5 py-3 rounded-full text-white text-sm">
                   <CheckCircle2 className="w-5 h-5 text-emerald-300" />
                   <span>Thank you for subscribing to our updates!</span>
                 </div>
               ) : (
                 <form
                   onSubmit={handleSubmit(onNewsletterSubmit)}
-                  className="flex flex-col sm:flex-row gap-2 relative"
+                  className="w-full flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 relative"
                 >
-                  <div className="flex-1 relative">
+                  <div className="flex-1 min-w-0 relative">
                     <input
                       type="email"
                       {...register('email')}
                       placeholder={siteConfig.newsletter.placeholder}
-                      className="w-full px-5 py-3 rounded-pill bg-white text-gray-900 placeholder:text-gray-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#10B981] font-sans"
+                      className="w-full px-5 py-3 rounded-full bg-white text-gray-900 placeholder:text-gray-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#10B981] font-sans shadow-sm"
                     />
                     {errors.email && (
                       <p className="text-xs text-[#F5A623] mt-1 font-semibold pl-3">
@@ -104,7 +104,7 @@ export function Footer() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="px-7 py-3 rounded-pill bg-[#10B981] hover:bg-[#059669] text-white font-bold text-sm transition-all duration-300 flex items-center justify-center gap-1.5 shadow-md flex-shrink-0 cursor-pointer"
+                    className="px-7 py-3 rounded-full bg-[#10B981] hover:bg-[#059669] text-white font-bold text-sm transition-all duration-300 flex items-center justify-center gap-1.5 shadow-md flex-shrink-0 cursor-pointer whitespace-nowrap"
                   >
                     <span>{siteConfig.newsletter.buttonText}</span>
                     <Send className="w-3.5 h-3.5" />
