@@ -32,15 +32,15 @@ export function Header() {
       <header
         className={`sticky top-0 z-50 w-full transition-all duration-300 ease-in-out bg-white ${
           isScrolled
-            ? 'shadow-header py-2.5'
-            : 'py-4 md:py-5 border-b border-gray-100'
+            ? 'shadow-header py-2'
+            : 'py-2.5 md:py-3 border-b border-gray-100'
         }`}
       >
         <Container size="wide">
           <div className="flex items-center justify-between">
             {/* Official IJMA Crest & Typography */}
             <Link href="/" className="relative flex-shrink-0 flex items-center gap-2.5 sm:gap-3.5 group">
-              <div className="relative w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[70px] md:h-[70px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+              <div className="relative w-[68px] h-[68px] sm:w-[78px] sm:h-[78px] md:w-[88px] md:h-[88px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src={siteConfig.school.logo}
                   alt={siteConfig.school.fullName}
