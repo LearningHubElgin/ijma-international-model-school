@@ -39,14 +39,14 @@ export function Header() {
         <Container size="wide">
           <div className="flex items-center justify-between">
             {/* Official IJMA Crest & Typography */}
-            <Link href="/" className="relative flex-shrink-0 flex items-center gap-2.5 sm:gap-3.5 group">
-              <div className="relative w-[68px] h-[68px] sm:w-[78px] sm:h-[78px] md:w-[88px] md:h-[88px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <Link href="/" className="relative flex-shrink-0 flex items-center gap-3 sm:gap-4 group">
+              <div className="relative w-[76px] h-[76px] sm:w-[92px] sm:h-[92px] md:w-[108px] md:h-[108px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src={siteConfig.school.logo}
                   alt={siteConfig.school.fullName}
                   fill
                   priority
-                  className="object-contain"
+                  className="object-contain scale-[1.12]"
                 />
               </div>
               <div className="flex flex-col justify-center text-left">
