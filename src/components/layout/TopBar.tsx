@@ -34,7 +34,11 @@ export function TopBar() {
 
           {/* Right Social Links & Arabic Motto */}
           <div className="flex items-center space-x-4">
-            <span className="text-[#F5A623] font-semibold text-sm hidden lg:inline tracking-wider">
+            <span
+              dir="rtl"
+              lang="ar"
+              className="text-[#FCD34D] font-bold text-base xl:text-[18px] leading-none hidden lg:inline tracking-normal drop-shadow-[0_1px_1px_rgba(0,0,0,0.35)]"
+            >
               {siteConfig.school.arabicMotto}
             </span>
             <span className="text-white/60 hidden lg:inline">•</span>
