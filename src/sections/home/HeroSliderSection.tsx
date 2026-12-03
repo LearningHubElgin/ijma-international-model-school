@@ -12,7 +12,7 @@ import { CloudWaveDivider } from '@/components/ui/CloudWaveDivider';
 
 export function HeroSliderSection() {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, duration: 25 }, [
-    Autoplay({ delay: 3000, stopOnInteraction: false, stopOnMouseEnter: false }),
+    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false }),
   ]);
 
   const [selectedIndex, setSelectedIndex] = useState(0);
@@ -49,7 +49,8 @@ export function HeroSliderSection() {
         }
       });
 
-      // Resume standard 3-second autoplay for image slides
+      // Resume standard 2-second autoplay for image slides
+      autoplay?.reset();
       autoplay?.play();
     }
   }, [emblaApi]);
