@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import Image from 'next/image';
 import useEmblaCarousel from 'embla-carousel-react';
-import Autoplay from 'embla-carousel-autoplay';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Volume2, VolumeX, Play } from 'lucide-react';
 import { siteConfig } from '@/content/site.config';
@@ -11,9 +10,7 @@ import { Button } from '@/components/ui/Button';
 import { CloudWaveDivider } from '@/components/ui/CloudWaveDivider';
 
 export function HeroSliderSection() {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, duration: 25 }, [
-    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false }),
-  ]);
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, duration: 25 });
 
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [isMuted, setIsMuted] = useState(true);
@@ -24,13 +21,9 @@ export function HeroSliderSection() {
     const index = emblaApi.selectedScrollSnap();
     setSelectedIndex(index);
 
-    const autoplay = emblaApi.plugins()?.autoplay;
     const activeSlide = siteConfig.heroSlides[index];
 
     if (activeSlide && (activeSlide as any).isVideo) {
-      // For video slide: stop 3-second autoplay timer so the video plays fully
-      autoplay?.stop();
-
       // Play the video from the beginning
       const video = videoRefs.current[index];
       if (video) {
@@ -48,10 +41,6 @@ export function HeroSliderSection() {
           v.pause();
         }
       });
-
-      // Resume standard 2-second autoplay for image slides
-      autoplay?.reset();
-      autoplay?.play();
     }
   }, [emblaApi]);
 
@@ -60,7 +49,26 @@ export function HeroSliderSection() {
     onSelect();
     emblaApi.on('select', onSelect);
     emblaApi.on('reInit', onSelect);
+    return () => {
+      emblaApi.off('select', onSelect);
+      emblaApi.off('reInit', onSelect);
+    };
   }, [emblaApi, onSelect]);
+
+  // Deterministic 2-second auto-slide for image slides (video slides advance via onEnded)
+  useEffect(() => {
+    if (!emblaApi) return;
+    const activeSlide = siteConfig.heroSlides[selectedIndex];
+    if (activeSlide && (activeSlide as any).isVideo) {
+      return;
+    }
+
+    const timer = setTimeout(() => {
+      emblaApi.scrollNext();
+    }, 2000);
+
+    return () => clearTimeout(timer);
+  }, [emblaApi, selectedIndex]);
 
   const toggleMute = () => {
     const nextMuted = !isMuted;
