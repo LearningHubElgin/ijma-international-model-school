@@ -37,7 +37,7 @@ export function Header() {
         }`}
       >
         <Container size="wide">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-4 lg:gap-6 xl:gap-8">
             {/* Official IJMA Crest & Typography */}
             <Link href="/" className="relative flex-shrink-0 flex items-center gap-3 sm:gap-4 group">
               <div className="relative w-[76px] h-[76px] sm:w-[92px] sm:h-[92px] md:w-[108px] md:h-[108px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
@@ -63,7 +63,7 @@ export function Header() {
             </Link>
 
             {/* Desktop Navigation - Proportional, Sleek & Modern */}
-            <nav className="hidden lg:flex items-center space-x-0.5 xl:space-x-1" aria-label="Main Navigation">
+            <nav className="hidden lg:flex items-center space-x-0.5 xl:space-x-1 lg:ml-4 xl:ml-8" aria-label="Main Navigation">
               {siteConfig.navigation.map((item) => {
                 const isActive =
                   item.href === '/'
