@@ -55,13 +55,9 @@ export function HeroSliderSection() {
     };
   }, [emblaApi, onSelect]);
 
-  // Deterministic 2-second auto-slide for image slides (video slides advance via onEnded)
+  // Deterministic 2-second auto-slide for all slides (including video slide)
   useEffect(() => {
     if (!emblaApi) return;
-    const activeSlide = siteConfig.heroSlides[selectedIndex];
-    if (activeSlide && (activeSlide as any).isVideo) {
-      return;
-    }
 
     const timer = setTimeout(() => {
       emblaApi.scrollNext();
