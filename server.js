@@ -3,7 +3,9 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = process.env.PORT || 3005;
-const PUBLIC_DIR = path.join(__dirname, 'out');
+const PUBLIC_DIR = fs.existsSync(path.join(__dirname, '.next-build', 'index.html'))
+  ? path.join(__dirname, '.next-build')
+  : path.join(__dirname, 'out');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
