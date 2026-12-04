@@ -69,6 +69,11 @@ export const siteConfig = {
           href: '/about-us#campus',
           description: 'Modern smart air-conditioned classrooms, STEM labs, and sports arenas.',
         },
+        {
+          label: "Principal's Talk",
+          href: '/about-us/principal-talk',
+          description: 'Inspiring message from Dr. Sarfraz Adi, Chief Administrator.',
+        },
       ],
     },
     {
@@ -782,6 +787,17 @@ export const siteConfig = {
       className: 'CLASS LKG TO CLASS IV',
       timing: '8.00 am to 12.00 noon',
     },
+  },
+
+  principalTalk: {
+    sectionTitle: "Principal's Talk",
+    name: 'Dr. Sarfraz Adi',
+    role: 'Chief Administrator - IJMA International Model School, Kolkata.',
+    photo: '/assets/ijma/photos/dr-sarfraz-adi.jpeg',
+    englishMessage:
+      'Our mission goes beyond preparing students for examinations; we are nurturing curious thinkers, compassionate leaders, and resilient global citizens rooted in strong ethical values.',
+    arabicMessage:
+      'رسالتنا تتجاوز مجرد إعداد الطلاب للامتحانات؛ فنحن نرعى مفكرين شغوفين بالمعرفة، وقادةً رحماء، ومواطنين عالميين متزنين راسخين في القيم الأخلاقية السامية.',
   },
 
   footer: {
