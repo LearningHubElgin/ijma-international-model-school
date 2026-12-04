@@ -4,9 +4,8 @@ import { Metadata } from 'next';
 import { InnerPageBanner } from '@/components/layout/InnerPageBanner';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
-import { Button } from '@/components/ui/Button';
 import { siteConfig } from '@/content/site.config';
-import { Quote, ArrowLeft, Phone, Sparkles } from 'lucide-react';
+import { Quote, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: "Principal's Talk | Dr. Sarfraz Adi | IJMA International Model School Kolkata",
@@ -87,18 +86,6 @@ export default function PrincipalTalkPage() {
                     <blockquote className="text-lg sm:text-2xl font-bold leading-loose text-white text-right">
                       &laquo;{principalTalk.arabicMessage}&raquo;
                     </blockquote>
-                  </div>
-
-                  {/* Action Buttons */}
-                  <div className="pt-2 flex flex-wrap gap-3">
-                    <Button variant="outline" href="/about-us">
-                      <ArrowLeft className="w-4 h-4 mr-2" />
-                      <span>Back to About Us</span>
-                    </Button>
-                    <Button variant="primary" href="/contact-us">
-                      <Phone className="w-4 h-4 mr-2" />
-                      <span>Contact Campus</span>
-                    </Button>
                   </div>
                 </div>
               </div>
