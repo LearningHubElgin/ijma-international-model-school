@@ -36,11 +36,11 @@ export function Header() {
             : 'py-2.5 md:py-3 border-b border-gray-100'
         }`}
       >
-        <Container size="wide">
-          <div className="flex items-center justify-between gap-2 lg:gap-3 xl:gap-5">
+        <div className="max-w-[1440px] mx-auto w-full px-4 sm:px-6">
+          <div className="flex items-center justify-between gap-2 xl:gap-3">
             {/* Official IJMA Crest & Typography */}
-            <Link href="/" className="relative flex-shrink-0 flex items-center gap-2.5 sm:gap-3 group">
-              <div className="relative w-[76px] h-[76px] sm:w-[88px] sm:h-[88px] md:w-[98px] md:h-[98px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <Link href="/" className="relative flex-shrink-0 flex items-center gap-2 sm:gap-2.5 group">
+              <div className="relative w-[72px] h-[72px] sm:w-[82px] sm:h-[82px] md:w-[92px] md:h-[92px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src={siteConfig.school.logo}
                   alt={siteConfig.school.fullName}
@@ -50,20 +50,20 @@ export function Header() {
                 />
               </div>
               <div className="flex flex-col justify-center text-left">
-                <span className="text-[11px] sm:text-[12.5px] md:text-[14px] font-bold text-[#0A5C36] tracking-wide leading-none mb-0.5">
+                <span className="text-[11px] sm:text-[12px] md:text-[13px] font-bold text-[#0A5C36] tracking-wide leading-none mb-0.5">
                   {siteConfig.school.urduName}
                 </span>
-                <span className="text-[14px] sm:text-[16px] md:text-[17px] xl:text-[19px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors">
+                <span className="text-[13px] sm:text-[15px] md:text-[16px] xl:text-[17.5px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors whitespace-nowrap">
                   IJMA INTERNATIONAL MODEL SCHOOL
                 </span>
-                <span className="text-[9.5px] sm:text-[10.5px] md:text-[11px] text-[#F5A623] font-bold tracking-wider uppercase leading-tight mt-0.5">
+                <span className="text-[9px] sm:text-[10px] md:text-[10.5px] text-[#F5A623] font-bold tracking-wider uppercase leading-tight mt-0.5">
                   TOPSIA, KOLKATA • ENGLISH MEDIUM CBSE
                 </span>
               </div>
             </Link>
 
             {/* Desktop Navigation - Proportional, Sleek & Modern */}
-            <nav className="hidden lg:flex items-center space-x-0.5 xl:space-x-1 lg:ml-2 xl:ml-4" aria-label="Main Navigation">
+            <nav className="hidden lg:flex items-center space-x-0 xl:space-x-0.5 lg:ml-1 xl:ml-2" aria-label="Main Navigation">
               {siteConfig.navigation.map((item) => {
                 const isActive =
                   item.href === '/'
@@ -82,7 +82,7 @@ export function Header() {
                   >
                     <Link
                       href={item.href}
-                      className={`inline-flex items-center px-1.5 xl:px-2 py-1.5 rounded-full text-[12.5px] xl:text-[13.5px] font-bold whitespace-nowrap transition-all duration-200 ${
+                      className={`inline-flex items-center px-1.5 xl:px-2 py-1.5 rounded-full text-[12px] xl:text-[13px] font-bold whitespace-nowrap transition-all duration-200 ${
                         isActive
                           ? 'text-[#0A5C36] bg-emerald-50 border border-emerald-200/60 shadow-xs'
                           : isHovered
@@ -194,7 +194,7 @@ export function Header() {
               <button
                 type="button"
                 onClick={() => setEnquireModalOpen(true)}
-                className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#0A5C36] hover:bg-[#10B981] text-white font-bold text-xs sm:text-sm tracking-wide whitespace-nowrap transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer hover:scale-105"
+                className="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-full bg-[#0A5C36] hover:bg-[#10B981] text-white font-bold text-xs xl:text-[13px] tracking-wide whitespace-nowrap transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer hover:scale-105"
               >
                 Enquire Now
               </button>
@@ -209,7 +209,7 @@ export function Header() {
               </button>
             </div>
           </div>
-        </Container>
+        </div>
       </header>
 
       {/* Mobile Drawer */}
