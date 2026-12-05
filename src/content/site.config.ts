@@ -139,6 +139,7 @@ export const siteConfig = {
       ],
     },
     { label: 'Contact Us', href: '/contact-us' },
+    { label: 'Prospectus (2026)', href: '/prospectus' },
   ] as NavItem[],
 
   heroSlides: [

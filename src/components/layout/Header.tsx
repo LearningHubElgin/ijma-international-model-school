@@ -37,10 +37,10 @@ export function Header() {
         }`}
       >
         <Container size="wide">
-          <div className="flex items-center justify-between gap-4 lg:gap-6 xl:gap-8">
+          <div className="flex items-center justify-between gap-2 lg:gap-3 xl:gap-5">
             {/* Official IJMA Crest & Typography */}
-            <Link href="/" className="relative flex-shrink-0 flex items-center gap-3 sm:gap-4 group">
-              <div className="relative w-[76px] h-[76px] sm:w-[92px] sm:h-[92px] md:w-[108px] md:h-[108px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <Link href="/" className="relative flex-shrink-0 flex items-center gap-2.5 sm:gap-3 group">
+              <div className="relative w-[76px] h-[76px] sm:w-[88px] sm:h-[88px] md:w-[98px] md:h-[98px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src={siteConfig.school.logo}
                   alt={siteConfig.school.fullName}
@@ -53,7 +53,7 @@ export function Header() {
                 <span className="text-[11px] sm:text-[12.5px] md:text-[14px] font-bold text-[#0A5C36] tracking-wide leading-none mb-0.5">
                   {siteConfig.school.urduName}
                 </span>
-                <span className="text-[14px] sm:text-[16px] md:text-[18px] xl:text-[20px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors">
+                <span className="text-[14px] sm:text-[16px] md:text-[17px] xl:text-[19px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors">
                   IJMA INTERNATIONAL MODEL SCHOOL
                 </span>
                 <span className="text-[9.5px] sm:text-[10.5px] md:text-[11px] text-[#F5A623] font-bold tracking-wider uppercase leading-tight mt-0.5">
@@ -63,7 +63,7 @@ export function Header() {
             </Link>
 
             {/* Desktop Navigation - Proportional, Sleek & Modern */}
-            <nav className="hidden lg:flex items-center space-x-0.5 xl:space-x-1 lg:ml-4 xl:ml-8" aria-label="Main Navigation">
+            <nav className="hidden lg:flex items-center space-x-0.5 xl:space-x-1 lg:ml-2 xl:ml-4" aria-label="Main Navigation">
               {siteConfig.navigation.map((item) => {
                 const isActive =
                   item.href === '/'
@@ -82,7 +82,7 @@ export function Header() {
                   >
                     <Link
                       href={item.href}
-                      className={`inline-flex items-center px-2 xl:px-2.5 py-1.5 rounded-full text-[13px] xl:text-[14px] font-bold whitespace-nowrap transition-all duration-200 ${
+                      className={`inline-flex items-center px-1.5 xl:px-2 py-1.5 rounded-full text-[12.5px] xl:text-[13.5px] font-bold whitespace-nowrap transition-all duration-200 ${
                         isActive
                           ? 'text-[#0A5C36] bg-emerald-50 border border-emerald-200/60 shadow-xs'
                           : isHovered
