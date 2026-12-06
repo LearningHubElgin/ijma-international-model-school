@@ -25,7 +25,7 @@ export default function ApplicationProcessPage() {
     {
       step: '02',
       title: 'Campus Tour & Academic Counseling',
-      desc: 'Tour our air-conditioned smart classrooms, STEM robotics lab, and sports arenas. Our academic team conducts a friendly discussion to understand your child’s learning interests.',
+      desc: 'Tour our interactive smart classrooms, STEM robotics lab, and sports arenas. Our academic team conducts a friendly discussion to understand your child’s learning interests.',
     },
     {
       step: '03',

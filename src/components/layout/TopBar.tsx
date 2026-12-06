@@ -12,7 +12,7 @@ export function TopBar() {
           <div className="flex items-center space-x-6">
             <div className="flex items-center gap-1.5 text-white/90 font-medium">
               <MapPin className="w-3.5 h-3.5 text-[#F5A623]" />
-              <span>Topsia, Kolkata – 700046</span>
+              <span>Kolkata – 700046</span>
             </div>
 
             <a

@@ -54,7 +54,7 @@ export default function AcademicsPage() {
                 'CBSE English Medium syllabus designed for global competence',
                 'Comprehensive Islamic Studies: Quran, Hadith, Seerah & Akhlaq',
                 'STEM & Robotics practical lab training from foundational years',
-                'Air-conditioned smart classrooms equipped with Interactive Panels',
+                'Interactive smart classrooms equipped with Interactive Panels',
                 'Emphasis on moral character (Tarbiyah) and self-discipline',
               ].map((item, idx) => (
                 <div key={idx} className="flex items-start gap-3">

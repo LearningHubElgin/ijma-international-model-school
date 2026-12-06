@@ -67,7 +67,7 @@ export const siteConfig = {
         {
           label: 'Topsia Kolkata Campus',
           href: '/about-us#campus',
-          description: 'Modern smart air-conditioned classrooms, STEM labs, and sports arenas.',
+          description: 'Modern interactive smart classrooms, STEM labs, and sports arenas.',
         },
         {
           label: "Principal's Talk",
@@ -175,7 +175,7 @@ export const siteConfig = {
       title: 'Inspiring Future Innovators',
       subtitle: 'Hands-on Robotics, Science Labs & Creative Mathematics',
       description:
-        'Equipping students with modern scientific inquiry, electronic circuitry, mechanical robotics, and critical thinking skills in air-conditioned smart labs.',
+        'Equipping students with modern scientific inquiry, electronic circuitry, mechanical robotics, and critical thinking skills in modern smart labs.',
       ctaText: 'Explore STEM Labs',
       ctaHref: '/academics#stem',
       image: '/assets/ijma/photos/Art-class-wide.jpg',
@@ -289,7 +289,7 @@ export const siteConfig = {
       id: 'smart-classrooms',
       title: 'Interactive Smart Classrooms',
       description:
-        'Air-conditioned classrooms outfitted with Interactive Flat Displays, digital audio-visual resources, and ergonomically designed furniture.',
+        'Smart classrooms outfitted with Interactive Flat Displays, digital audio-visual resources, and ergonomically designed furniture.',
       color: '#1cbbb4',
       image: '/assets/ijma/photos/Parent-tyeacher-meeting.jpeg',
       href: '/about-us#campus',
@@ -380,13 +380,13 @@ export const siteConfig = {
     eyebrow: 'School Facilities & Infrastructure',
     heading: 'State-of-the-Art Islamic Model Campus',
     description:
-      'Situated in Topsia, Kolkata, our campus features fully air-conditioned, digitally enabled classrooms, interactive flat panels, dedicated STEM & robotics learning corners, and safe synthetic turf athletic grounds.',
+      'Situated in Topsia, Kolkata, our campus features digitally enabled smart classrooms, interactive flat panels, dedicated STEM & robotics learning corners, and safe synthetic turf athletic grounds.',
     list: [
       {
         id: 'smart-classrooms',
         title: 'Smart Classrooms',
         description:
-          'Air-conditioned classrooms equipped with large Interactive Flat Panel displays for engaging multimedia lessons.',
+          'Modern classrooms equipped with large Interactive Flat Panel displays for engaging multimedia lessons.',
         ctaText: 'View More',
         ctaHref: '/about-us#campus',
         icon: '/assets/decorative/doodle-book.svg',
@@ -424,30 +424,30 @@ export const siteConfig = {
   counters: [
     {
       id: 1,
-      value: 1200,
+      value: 200,
       suffix: '+',
       label: 'Students Enrolled',
       icon: '/assets/decorative/counter-icon-0.svg',
     },
     {
       id: 2,
-      value: 25,
+      value: 16,
       suffix: '+',
-      label: 'Smart Air-Conditioned Classrooms',
+      label: 'Interactive Smart Classrooms',
       icon: '/assets/decorative/counter-icon-1.svg',
     },
     {
       id: 3,
-      value: 50,
+      value: 25,
       suffix: '+',
-      label: 'Dedicated & Qualified Faculty',
+      label: 'Qualified Faculties',
       icon: '/assets/decorative/counter-icon-2.svg',
     },
     {
       id: 4,
       value: 2022,
       suffix: '',
-      label: 'Year Established in Kolkata',
+      label: 'Year of Establishment',
       icon: '/assets/decorative/counter-icon-3.svg',
     },
   ],

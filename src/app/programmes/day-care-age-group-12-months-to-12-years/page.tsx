@@ -14,7 +14,7 @@ export default function DayCarePage() {
       title="Day Care"
       ageRange="12 Months - 12 Years"
       badge="Safe & Loving Home Away From Home"
-      overview="Understanding the busy schedules of modern working parents, our Day Care facility provides a secure, loving, and hygienic second home. We offer balanced nutritionist-planned meals, comfortable air-conditioned rest beds, supervised homework sessions, and continuous recreational activities under watchful caregivers."
+      overview="Understanding the busy schedules of modern working parents, our Day Care facility provides a secure, loving, and hygienic second home. We offer balanced nutritionist-planned meals, comfortable rest beds, supervised homework sessions, and continuous recreational activities under watchful caregivers."
       objectives={[
         'Full-day safety in CCTV-monitored, sanitized environments',
         'Balanced, freshly prepared breakfast, lunch, and evening snacks',

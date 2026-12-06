@@ -22,7 +22,7 @@ export default function MontessoriMethodologyPage() {
         'Self-directed hands-on apparatus building deep focus and concentration',
         'Early phonetic literacy and sensorial mathematics materials',
         'Gentle integration of Islamic daily Duas, manners, and Arabic alphabet',
-        'Air-conditioned, child-safe classrooms with rounded furniture in Topsia',
+        'Modern, child-safe classrooms with rounded furniture in Kolkata',
         'Continuous observation and developmental feedback for parents',
       ]}
       image="/assets/ijma/photos/teacher-watching-art-of the-students.jpeg"

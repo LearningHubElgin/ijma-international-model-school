@@ -79,7 +79,7 @@ export default function EligibilityFeePage() {
           <SectionHeading
             eyebrow="Affordable & Transparent"
             title="School Fee Guidelines"
-            description="Our fee structure is designed to offer accessible, top-tier CBSE academic standards, air-conditioned smart classrooms, STEM robotics, and certified Karate training in Kolkata."
+            description="Our fee structure is designed to offer accessible, top-tier CBSE academic standards, interactive smart classrooms, STEM robotics, and certified Karate training in Kolkata."
           />
 
           <div className="max-w-3xl mx-auto mb-8 p-4 rounded-xl bg-amber-50 border border-amber-300 text-amber-800 text-xs sm:text-sm flex items-start gap-3">
@@ -114,7 +114,7 @@ export default function EligibilityFeePage() {
                   </li>
                   <li className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-500" />
-                    <span>AC Child-Safe Classrooms</span>
+                    <span>Smart Child-Safe Classrooms</span>
                   </li>
                 </ul>
               </div>

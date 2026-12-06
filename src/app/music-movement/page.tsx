@@ -23,7 +23,7 @@ export default function MusicMovementPage() {
         'Vocal recitation circles strengthening breath control, Tajweed, and diction',
         'Bilateral body coordination exercises and balance games',
         'Eurhythmic clap drills fostering active auditory focus and rhythm',
-        'Joyful, wholesome creative movement in air-conditioned spaces',
+        'Joyful, wholesome creative movement in dedicated activity spaces',
       ]}
       image="/assets/ijma/photos/Art-seminer.jpeg"
     />

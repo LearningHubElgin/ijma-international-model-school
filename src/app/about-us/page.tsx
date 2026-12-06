@@ -31,7 +31,7 @@ export default function AboutUsPage() {
     {
       icon: <Shield className="w-8 h-8 text-[#f7941e]" />,
       title: 'Safe & Modern Campus',
-      desc: 'Air-conditioned smart classrooms, CCTV security, dedicated female attendants, and certified child safety protocols in Topsia Kolkata.',
+      desc: 'Interactive smart classrooms, CCTV security, dedicated female attendants, and certified child safety protocols in Kolkata.',
     },
     {
       icon: <Award className="w-8 h-8 text-[#1cbbb4]" />,
@@ -188,7 +188,7 @@ export default function AboutUsPage() {
           <SectionHeading
             eyebrow="Campus Snapshots"
             title="Modern Facilities in Topsia, Kolkata"
-            description="Tour our active learning environments, from AC smart classrooms to martial arts arenas and STEM discovery corners."
+            description="Tour our active learning environments, from interactive smart classrooms to martial arts arenas and STEM discovery corners."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -200,7 +200,7 @@ export default function AboutUsPage() {
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
-                <span className="text-white font-bold text-sm">AC Smart Classrooms & PTM Sessions</span>
+                <span className="text-white font-bold text-sm">Smart Classrooms & PTM Sessions</span>
               </div>
             </div>
 

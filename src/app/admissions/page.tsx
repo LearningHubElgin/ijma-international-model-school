@@ -25,7 +25,7 @@ export default function AdmissionsPage() {
     {
       num: '02',
       title: 'Campus Tour & Interaction',
-      desc: 'Tour our air-conditioned smart classrooms, STEM labs, and meet our academic counselors with your child.',
+      desc: 'Tour our interactive smart classrooms, STEM labs, and meet our academic counselors with your child.',
     },
     {
       num: '03',

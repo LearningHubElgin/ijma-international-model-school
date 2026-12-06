@@ -53,11 +53,13 @@ export function Header() {
                 <span className="text-[11px] sm:text-[12px] md:text-[13px] font-bold text-[#0A5C36] tracking-wide leading-none mb-0.5">
                   {siteConfig.school.urduName}
                 </span>
-                <span className="text-[13px] sm:text-[15px] md:text-[16px] xl:text-[17.5px] font-black text-gray-900 tracking-tight leading-tight group-hover:text-[#0A5C36] transition-colors whitespace-nowrap">
-                  IJMA INTERNATIONAL MODEL SCHOOL
+                <span className="text-[13.5px] sm:text-[15.5px] md:text-[17px] xl:text-[18.5px] font-extrabold text-[#D12B22] tracking-wide leading-[1.08] uppercase group-hover:text-[#0A5C36] transition-colors">
+                  IJMA INTERNATIONAL
+                  <br />
+                  MODEL SCHOOL
                 </span>
                 <span className="text-[9px] sm:text-[10px] md:text-[10.5px] text-[#F5A623] font-bold tracking-wider uppercase leading-tight mt-0.5">
-                  TOPSIA, KOLKATA • ENGLISH MEDIUM CBSE
+                  KOLKATA • ENGLISH MEDIUM CBSE
                 </span>
               </div>
             </Link>

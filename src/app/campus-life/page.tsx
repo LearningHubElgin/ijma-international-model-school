@@ -99,7 +99,7 @@ export default function CampusLifePage() {
       badge: 'Parent Partnership',
       title: 'Parent-Teacher Orientation & Smart Classrooms',
       description:
-        'We believe parents are vital partners in education. Our regular PTM sessions in air-conditioned digital smart classrooms provide parents with comprehensive feedback on academic progress, Tarbiyah milestones, and cognitive growth.',
+        'We believe parents are vital partners in education. Our regular PTM sessions in digital smart classrooms provide parents with comprehensive feedback on academic progress, Tarbiyah milestones, and cognitive growth.',
       image: '/assets/ijma/photos/Parent-tyeacher-meeting.jpeg',
       highlights: [
         'One-on-one personalized consultations between parents and educators',

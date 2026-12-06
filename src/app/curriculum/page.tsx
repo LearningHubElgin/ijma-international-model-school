@@ -23,7 +23,7 @@ export default function CurriculumPage() {
         'Quranic Tajweed recitation, daily Duas, and Islamic history',
         'Hands-on STEM robotics laboratory and mathematics models',
         'Multilingual language skills: English, Urdu, Hindi, Bengali & Arabic',
-        'Continuous developmental tracking in air-conditioned smart classrooms',
+        'Continuous developmental tracking in interactive smart classrooms',
       ]}
       image="/assets/ijma/photos/Art-class.jpg"
     />
