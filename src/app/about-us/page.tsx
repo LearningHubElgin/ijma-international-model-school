@@ -49,6 +49,68 @@ export default function AboutUsPage() {
         bgImage="/assets/ijma/photos/ijma-students-teachers-group.jpg"
       />
 
+      {/* Principal's Talk Section */}
+      <Section bg="white" id="principal-talk">
+        <Container>
+          <div className="max-w-5xl mx-auto bg-[#F8FAF9] rounded-3xl p-6 sm:p-10 border border-emerald-100 shadow-lg">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              {/* Portrait */}
+              <div className="lg:col-span-4 flex flex-col items-center">
+                <div className="relative w-full max-w-[260px] aspect-[3/4] rounded-2xl overflow-hidden shadow-xl border-4 border-white ring-2 ring-[#0A5C36]/20">
+                  <Image
+                    src={siteConfig.principalTalk.photo}
+                    alt={siteConfig.principalTalk.name}
+                    fill
+                    className="object-cover object-top"
+                    sizes="280px"
+                  />
+                </div>
+                <div className="mt-4 text-center">
+                  <h3 className="text-lg sm:text-xl font-black text-[#0A5C36]">
+                    {siteConfig.principalTalk.name}
+                  </h3>
+                  <p className="text-xs font-semibold text-gray-600 mt-0.5">
+                    {siteConfig.principalTalk.role}
+                  </p>
+                </div>
+              </div>
+
+              {/* Message in English & Arabic */}
+              <div className="lg:col-span-8 space-y-4">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-bold text-[#0A5C36]">
+                  <Sparkles className="w-3.5 h-3.5 text-[#F5A623]" />
+                  <span>Principal&apos;s Talk</span>
+                </div>
+
+                <div className="bg-white rounded-2xl p-5 sm:p-6 border border-emerald-100 shadow-xs">
+                  <Quote className="w-6 h-6 text-[#10B981]/40 mb-2" />
+                  <p className="text-sm sm:text-lg font-bold text-gray-900 leading-relaxed">
+                    &ldquo;{siteConfig.principalTalk.englishMessage}&rdquo;
+                  </p>
+                </div>
+
+                <div
+                  dir="rtl"
+                  lang="ar"
+                  className="bg-[#0A5C36] text-white rounded-2xl p-5 sm:p-6 shadow-sm"
+                >
+                  <p className="text-base sm:text-xl font-bold leading-loose text-right text-white">
+                    &laquo;{siteConfig.principalTalk.arabicMessage}&raquo;
+                  </p>
+                </div>
+
+                <div className="pt-1">
+                  <Button variant="primary" href="/about-us/principal-talk">
+                    <span>Read Principal&apos;s Talk Page</span>
+                    <ArrowRight className="w-4 h-4 ml-2" />
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Container>
+      </Section>
+
       {/* Overview & Welcome */}
       <Section bg="white">
         <Container>
@@ -226,68 +288,6 @@ export default function AboutUsPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
                 <span className="text-white font-bold text-sm">Academic Merit & Award Ceremonies</span>
-              </div>
-            </div>
-          </div>
-        </Container>
-      </Section>
-
-      {/* Principal's Talk Section */}
-      <Section bg="white" id="principal-talk">
-        <Container>
-          <div className="max-w-5xl mx-auto bg-[#F8FAF9] rounded-3xl p-6 sm:p-10 border border-emerald-100 shadow-lg">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              {/* Portrait */}
-              <div className="lg:col-span-4 flex flex-col items-center">
-                <div className="relative w-full max-w-[260px] aspect-[3/4] rounded-2xl overflow-hidden shadow-xl border-4 border-white ring-2 ring-[#0A5C36]/20">
-                  <Image
-                    src={siteConfig.principalTalk.photo}
-                    alt={siteConfig.principalTalk.name}
-                    fill
-                    className="object-cover object-top"
-                    sizes="280px"
-                  />
-                </div>
-                <div className="mt-4 text-center">
-                  <h3 className="text-lg sm:text-xl font-black text-[#0A5C36]">
-                    {siteConfig.principalTalk.name}
-                  </h3>
-                  <p className="text-xs font-semibold text-gray-600 mt-0.5">
-                    {siteConfig.principalTalk.role}
-                  </p>
-                </div>
-              </div>
-
-              {/* Message in English & Arabic */}
-              <div className="lg:col-span-8 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-bold text-[#0A5C36]">
-                  <Sparkles className="w-3.5 h-3.5 text-[#F5A623]" />
-                  <span>Principal&apos;s Talk</span>
-                </div>
-
-                <div className="bg-white rounded-2xl p-5 sm:p-6 border border-emerald-100 shadow-xs">
-                  <Quote className="w-6 h-6 text-[#10B981]/40 mb-2" />
-                  <p className="text-sm sm:text-lg font-bold text-gray-900 leading-relaxed">
-                    &ldquo;{siteConfig.principalTalk.englishMessage}&rdquo;
-                  </p>
-                </div>
-
-                <div
-                  dir="rtl"
-                  lang="ar"
-                  className="bg-[#0A5C36] text-white rounded-2xl p-5 sm:p-6 shadow-sm"
-                >
-                  <p className="text-base sm:text-xl font-bold leading-loose text-right text-white">
-                    &laquo;{siteConfig.principalTalk.arabicMessage}&raquo;
-                  </p>
-                </div>
-
-                <div className="pt-1">
-                  <Button variant="primary" href="/about-us/principal-talk">
-                    <span>Read Principal&apos;s Talk Page</span>
-                    <ArrowRight className="w-4 h-4 ml-2" />
-                  </Button>
-                </div>
               </div>
             </div>
           </div>
