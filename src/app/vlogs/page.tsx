@@ -339,18 +339,26 @@ export default function VlogsPage() {
   return (
     <div className="flex-1 bg-white">
       {/* 1. Hero Banner */}
-      <div className="relative py-16 sm:py-24 bg-gradient-to-b from-[#0A5C36] via-[#08482A] to-[#043320] text-white overflow-hidden text-center">
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#10B981_1px,transparent_1px)] [background-size:24px_24px]" />
+      <div className="relative py-16 sm:py-24 bg-[#0A5C36] text-white overflow-hidden text-center">
+        <Image
+          src="/assets/ijma/photos/jashn-e-ijma-independence-day.jpg"
+          alt="Official IJMA Vlogs & Gallery"
+          fill
+          className="object-cover object-center"
+          priority
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0A5C36]/80 via-[#08482A]/75 to-[#043320]/90 pointer-events-none" />
         <Container className="relative z-10">
-          <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase mb-4 text-[#86EFAC]">
+          <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-xs border border-white/25 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase mb-4 text-[#86EFAC]">
             <Film className="w-4 h-4 text-[#F5A623]" />
             <span>Campus Vlogs, Video Highlights & Photo Gallery</span>
           </div>
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight mb-4">
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight mb-4 drop-shadow-[0_2px_8px_rgba(0,0,0,0.3)]">
             Official IJMA Vlogs & Gallery
           </h1>
-          <p className="text-base sm:text-lg text-emerald-100 max-w-2xl mx-auto leading-relaxed">
-            Discover life at IJMA International Model School in Topsia, Kolkata. Explore real video recordings of stage dramas, patriotic anthems, science presentations, and our complete photo gallery.
+          <p className="text-base sm:text-lg text-emerald-50 max-w-2xl mx-auto leading-relaxed">
+            Discover life at IJMA International Model School in Kolkata. Explore real video recordings of stage dramas, patriotic anthems, science presentations, and our complete photo gallery.
           </p>
 
           {/* Official YouTube Channel CTA */}

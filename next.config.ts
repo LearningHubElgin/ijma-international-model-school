@@ -1,12 +1,13 @@
 import type { NextConfig } from 'next';
+import { PHASE_PRODUCTION_BUILD } from 'next/constants';
 
-const nextConfig: NextConfig = {
-  output: 'export',
-  distDir: process.env.NODE_ENV === 'production' ? '.next-build' : '.next',
-  reactStrictMode: true,
-  images: {
-    unoptimized: true,
-  },
-};
-
-export default nextConfig;
+export default function config(phase: string): NextConfig {
+  return {
+    output: 'export',
+    distDir: phase === PHASE_PRODUCTION_BUILD ? '.next-build' : '.next',
+    reactStrictMode: true,
+    images: {
+      unoptimized: true,
+    },
+  };
+}
