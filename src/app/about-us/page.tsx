@@ -46,6 +46,7 @@ export default function AboutUsPage() {
         title="About Our School"
         badge="Nurturing Minds & Building Character"
         breadcrumbs={[{ label: 'About Us' }]}
+        bgImage="/assets/ijma/photos/ijma-students-teachers-group.jpg"
       />
 
       {/* Overview & Welcome */}
@@ -87,8 +88,8 @@ export default function AboutUsPage() {
               <Reveal variant="zoom-in" delay={0.2}>
                 <div className="relative aspect-[4/3] max-w-[520px] mx-auto rounded-3xl overflow-hidden shadow-2xl border-8 border-peach">
                   <Image
-                    src="/assets/ijma/photos/Art-class.jpg"
-                    alt="IJMA STEM & Creative Workshop"
+                    src="/assets/ijma/photos/ijma-students-teachers-group.jpg"
+                    alt="IJMA International Model School Students and Teachers"
                     fill
                     className="object-cover"
                   />
@@ -194,37 +195,37 @@ export default function AboutUsPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-md group">
               <Image
-                src="/assets/ijma/photos/Parent-tyeacher-meeting.jpeg"
-                alt="Parent Teacher Meeting & Smart Classrooms"
+                src="/assets/ijma/photos/pre-primary-smart-classroom.jpg"
+                alt="Pre-Primary Smart Classrooms"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
-                <span className="text-white font-bold text-sm">Smart Classrooms & PTM Sessions</span>
+                <span className="text-white font-bold text-sm">Pre-Primary Smart Classrooms</span>
               </div>
             </div>
 
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-md group">
               <Image
-                src="/assets/ijma/photos/Kerate-session.jpeg"
-                alt="Certified Karate Martial Arts Training"
+                src="/assets/ijma/photos/students-building-robot-car.jpg"
+                alt="Hands-on Robotics & STEM Lab"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
-                <span className="text-white font-bold text-sm">Karate Martial Arts Training</span>
+                <span className="text-white font-bold text-sm">Hands-on Robotics & STEM Lab</span>
               </div>
             </div>
 
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-md group">
               <Image
-                src="/assets/ijma/photos/teacher-watching-art-of the-students.jpeg"
-                alt="Art, Design & STEM Mentorship"
+                src="/assets/ijma/photos/certificate-award-ceremony.jpg"
+                alt="Academic Merit & Award Ceremonies"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
-                <span className="text-white font-bold text-sm">Creative Art & STEM Mentorship</span>
+                <span className="text-white font-bold text-sm">Academic Merit & Award Ceremonies</span>
               </div>
             </div>
           </div>

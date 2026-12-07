@@ -124,20 +124,8 @@ export function CountersStripSection() {
             }}
           />
 
-          <div className="max-w-[1600px] mx-auto relative z-10 flex items-center justify-between">
-            {/* Left Decorative Floating Image: studys.png (Child reading) */}
-            <div className="hidden xl:flex flex-shrink-0 w-60 2xl:w-72 select-none pointer-events-none animate-float-slow -ml-4 -my-8">
-              <Image
-                src="/assets/decorative/studys.png"
-                alt="Child studying"
-                width={300}
-                height={402}
-                className="w-full h-auto object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.12)]"
-                priority={false}
-              />
-            </div>
-
-            {/* Middle 4 Counters Grid */}
+          {/* Centered 4 Counters Grid */}
+          <div className="max-w-[1600px] mx-auto relative z-10 flex items-center justify-center">
             <div className="flex-1 max-w-5xl mx-auto">
               <Reveal variant="fade-up">
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 justify-items-center">
@@ -153,18 +141,6 @@ export function CountersStripSection() {
                   ))}
                 </div>
               </Reveal>
-            </div>
-
-            {/* Right Decorative Floating Image: cycle-play.png (Child riding bike) */}
-            <div className="hidden xl:flex flex-shrink-0 w-60 2xl:w-72 select-none pointer-events-none animate-float-reverse -mr-4 -my-8">
-              <Image
-                src="/assets/decorative/cycle-play.png"
-                alt="Child riding bike"
-                width={300}
-                height={401}
-                className="w-full h-auto object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.12)]"
-                priority={false}
-              />
             </div>
           </div>
         </div>

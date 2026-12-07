@@ -164,19 +164,8 @@ export function AboutSection() {
           </Reveal>
         </div>
 
-        {/* Bottom spacing & right-side decorative student image */}
-        <div className="mt-6 sm:mt-8 relative w-full flex items-center">
-          {/* Toddler Boy Sitting Playing with Blocks on Right Side of Divider */}
-          <div className="absolute right-0 sm:right-4 lg:right-8 -top-16 sm:-top-20 lg:-top-24 w-32 sm:w-40 lg:w-48 h-32 sm:h-40 lg:h-48 pointer-events-none z-20">
-            <Image
-              src={about.toddlerImage || '/assets/about/toddler-play.png'}
-              alt="Toddler Playing with Blocks"
-              width={180}
-              height={180}
-              className="object-contain"
-            />
-          </div>
-        </div>
+        {/* Bottom spacing */}
+        <div className="mt-4 sm:mt-6" />
       </Container>
     </section>
   );

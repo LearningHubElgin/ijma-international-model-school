@@ -24,6 +24,8 @@ export function InnerPageBanner({
   breadcrumbs,
   bgImage = '/assets/banners/page-banner.png',
 }: InnerPageBannerProps) {
+  const isCustomPhoto = bgImage !== '/assets/banners/page-banner.png';
+
   return (
     <section className="relative w-full py-16 sm:py-20 md:py-28 overflow-hidden text-center text-white min-h-[320px] sm:min-h-[380px] md:min-h-[440px] flex items-center justify-center">
       {/* Background Graphic */}
@@ -35,6 +37,9 @@ export function InnerPageBanner({
         priority
         sizes="100vw"
       />
+      {isCustomPhoto && (
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0A5C36]/80 via-[#0A5C36]/70 to-[#064E3B]/85 pointer-events-none" />
+      )}
 
       <Container>
         <div className="relative z-10 max-w-4xl mx-auto px-4">

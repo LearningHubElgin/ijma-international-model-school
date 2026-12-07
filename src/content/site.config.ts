@@ -190,7 +190,7 @@ export const siteConfig = {
         'Building resilience, self-defense, leadership, and moral rectitude through certified Karate sessions, sports tournaments, and award ceremonies.',
       ctaText: 'View Campus Life',
       ctaHref: '/campus-life',
-      image: '/assets/ijma/photos/Prize-Distirbution-serimony.jpg',
+      image: '/assets/ijma/photos/islamic-arabic-smart-class.jpg',
     },
     {
       id: 5,
@@ -216,8 +216,8 @@ export const siteConfig = {
       'In a supportive, modern, and morally uplifting atmosphere, we empower boys and girls to attain academic excellence while remaining firmly grounded in Islamic ethics, Quranic understanding, mutual respect, and social responsibility.',
     ctaText: 'Discover More About Us',
     ctaHref: '/about-us',
-    mainImage: '/assets/ijma/photos/Parent-tyeacher-meeting.jpeg',
-    toddlerImage: '/assets/ijma/photos/Runnig-student-in-sports-meet.jpg',
+    mainImage: '/assets/ijma/photos/ijma-students-teachers-group.jpg',
+    toddlerImage: '/assets/ijma/photos/first-day-of-school-1.jpg',
     floatingStar: '/assets/decorative/sleeping-star.svg',
     floatingRocket: '/assets/decorative/doodle-rocket.svg',
     floatingSwirls: '/assets/decorative/doodle-swirls.svg',
@@ -246,7 +246,7 @@ export const siteConfig = {
       description:
         'Quran recitation with Tajweed, daily Duas, Hadith studies, Seerah of Prophet Muhammad (PBUH), and foundational 7 Pillars of Faith (Iman).',
       color: '#0a6348',
-      image: '/assets/ijma/photos/Prize-Distirbution-serimony.jpg',
+      image: '/assets/ijma/photos/islamic-arabic-smart-class.jpg',
       href: '/academics#islamic-studies',
     },
     {
@@ -255,7 +255,7 @@ export const siteConfig = {
       description:
         'Hands-on engineering kits, motorized robotic cars, circuit design, and mechanical gears that awaken scientific curiosity and inventive minds.',
       color: '#1cbbb4',
-      image: '/assets/ijma/photos/Art-class.jpg',
+      image: '/assets/ijma/photos/students-building-robot-car.jpg',
       href: '/academics#stem',
     },
     {
@@ -282,7 +282,7 @@ export const siteConfig = {
       description:
         'Sprint races, athletics tournaments, and team sports on green synthetic turf promoting health, sportsmanship, and teamwork.',
       color: '#0a6375',
-      image: '/assets/ijma/photos/Runnig-student-in-sports-meet.jpg',
+      image: '/assets/ijma/photos/sports-trophy-presentation.jpg',
       href: '/campus-life#sports',
     },
     {
@@ -291,7 +291,7 @@ export const siteConfig = {
       description:
         'Smart classrooms outfitted with Interactive Flat Displays, digital audio-visual resources, and ergonomically designed furniture.',
       color: '#1cbbb4',
-      image: '/assets/ijma/photos/Parent-tyeacher-meeting.jpeg',
+      image: '/assets/ijma/photos/robotics-i-robot-lesson.jpg',
       href: '/about-us#campus',
     },
     {
@@ -300,7 +300,7 @@ export const siteConfig = {
       description:
         'Commemorating Maulana Abul Kalam Azad Birth Anniversary, academic merit awards, and cultural commemorations in Topsia, Kolkata.',
       color: '#f7941e',
-      image: '/assets/ijma/photos/Best-student-prize-distribution.jpeg',
+      image: '/assets/ijma/photos/certificate-award-ceremony.jpg',
       href: '/campus-life#events',
     },
   ],
@@ -320,7 +320,7 @@ export const siteConfig = {
         bgColor: '#0A5C36',
         description:
           'Nurturing sensory exploration, phonics, motor coordination, Islamic adab (etiquettes), and joyful play-based discovery.',
-        image: '/assets/ijma/photos/Art-class.jpg',
+        image: '/assets/ijma/photos/first-day-of-school-1.jpg',
         href: '/programmes',
       },
       {
@@ -330,7 +330,7 @@ export const siteConfig = {
         bgColor: '#10B981',
         description:
           'Early literacy, number concepts, basic Arabic alphabets, Dua memorization, and collaborative socialization.',
-        image: '/assets/ijma/photos/teacher-watching-art-of the-students.jpeg',
+        image: '/assets/ijma/photos/pre-primary-smart-classroom.jpg',
         href: '/programmes',
       },
       {
@@ -460,39 +460,87 @@ export const siteConfig = {
     items: [
       {
         id: 1,
-        title: 'Annual Sports Meet & Sprint Races',
+        title: 'Annual Sports Meet Trophy Ceremony',
         category: 'Athletics',
-        image: '/assets/ijma/photos/Runnig-student-in-sports-meet.jpg',
+        image: '/assets/ijma/photos/sports-trophy-presentation.jpg',
       },
       {
         id: 2,
-        title: 'STEM & Robotics Innovation Class',
+        title: 'Hands-On Robotics Car Assembly',
         category: 'Robotics',
-        image: '/assets/ijma/photos/Art-class.jpg',
+        image: '/assets/ijma/photos/students-building-robot-car.jpg',
       },
       {
         id: 3,
+        title: 'I ROBOT Smart Board STEM Class',
+        category: 'Robotics',
+        image: '/assets/ijma/photos/robotics-i-robot-lesson.jpg',
+      },
+      {
+        id: 4,
+        title: 'Arabic & Islamic Studies Smart Class',
+        category: 'Islamic Studies',
+        image: '/assets/ijma/photos/islamic-arabic-smart-class.jpg',
+      },
+      {
+        id: 5,
+        title: 'Pre-Primary Interactive Smart Classroom',
+        category: 'Early Years',
+        image: '/assets/ijma/photos/pre-primary-smart-classroom.jpg',
+      },
+      {
+        id: 6,
+        title: 'Certificate of Merit Award Ceremony',
+        category: 'Achievements',
+        image: '/assets/ijma/photos/certificate-award-ceremony.jpg',
+      },
+      {
+        id: 7,
+        title: 'IJMA Students & Faculty Community',
+        category: 'Campus Life',
+        image: '/assets/ijma/photos/ijma-students-teachers-group.jpg',
+      },
+      {
+        id: 8,
+        title: 'Primary Wing Interactive Classroom',
+        category: 'Academics',
+        image: '/assets/ijma/photos/classroom-english-arabic-lesson.jpg',
+      },
+      {
+        id: 9,
+        title: 'Primary Scholars in Class',
+        category: 'Academics',
+        image: '/assets/ijma/photos/primary-classroom-students.jpg',
+      },
+      {
+        id: 10,
+        title: 'Focused Classroom Learning',
+        category: 'Academics',
+        image: '/assets/ijma/photos/primary-classroom-smiling.jpg',
+      },
+      {
+        id: 11,
+        title: 'My 1st Day of School Celebration',
+        category: 'Early Years',
+        image: '/assets/ijma/photos/first-day-of-school-1.jpg',
+      },
+      {
+        id: 12,
+        title: 'Parents & Students Welcome Frame',
+        category: 'Early Years',
+        image: '/assets/ijma/photos/first-day-of-school-2.jpg',
+      },
+      {
+        id: 13,
         title: 'Karate & Self Defence Practice',
         category: 'Martial Arts',
         image: '/assets/ijma/photos/Kerate-session.jpeg',
       },
       {
-        id: 4,
+        id: 14,
         title: 'Science & Art Project Exhibition',
         category: 'Exhibitions',
         image: '/assets/ijma/photos/Art-exibition.jpeg',
-      },
-      {
-        id: 5,
-        title: 'Interactive Smart Classroom & Orientation',
-        category: 'Smart Learning',
-        image: '/assets/ijma/photos/Parent-tyeacher-meeting.jpeg',
-      },
-      {
-        id: 6,
-        title: 'National Education Day Prize Distribution',
-        category: 'Achievements',
-        image: '/assets/ijma/photos/Best-student-prize-distribution.jpeg',
       },
     ],
   },
