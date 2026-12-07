@@ -35,6 +35,7 @@ export default function UniformSchedulePage() {
           { label: 'Campus Life', href: '/campus-life' },
           { label: 'Uniform, Age & Schedule' },
         ]}
+        bgImage="/assets/ijma/photos/primary-classroom-smiling.jpg"
       />
 
       {/* 1. School Uniform Section */}

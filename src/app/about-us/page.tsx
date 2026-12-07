@@ -88,8 +88,8 @@ export default function AboutUsPage() {
               <Reveal variant="zoom-in" delay={0.2}>
                 <div className="relative aspect-[4/3] max-w-[520px] mx-auto rounded-3xl overflow-hidden shadow-2xl border-8 border-peach">
                   <Image
-                    src="/assets/ijma/photos/ijma-students-teachers-group.jpg"
-                    alt="IJMA International Model School Students and Teachers"
+                    src="/assets/ijma/photos/classroom-english-arabic-lesson.jpg"
+                    alt="IJMA Classroom Learning"
                     fill
                     className="object-cover"
                   />

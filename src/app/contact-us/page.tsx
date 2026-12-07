@@ -86,6 +86,7 @@ export default function ContactUsPage() {
         title="Contact Our Campus"
         badge="Get in Touch"
         breadcrumbs={[{ label: 'Contact Us' }]}
+        bgImage="/assets/ijma/photos/robotics-i-robot-lesson.jpg"
       />
 
       <Section bg="white">

@@ -67,6 +67,7 @@ export default function ApplicationProcessPage() {
           { label: 'Admissions', href: '/admissions' },
           { label: 'Application Process' },
         ]}
+        bgImage="/assets/ijma/photos/Parent-tyeacher-meeting.jpeg"
       />
 
       {/* 4 Steps Section */}

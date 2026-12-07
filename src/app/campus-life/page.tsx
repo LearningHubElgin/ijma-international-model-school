@@ -132,6 +132,7 @@ export default function CampusLifePage() {
         title="Campus Life & Activities"
         badge="Vibrant, Disciplined & Inspiring"
         breadcrumbs={[{ label: 'Campus Life' }]}
+        bgImage="/assets/ijma/photos/sports-trophy-presentation.jpg"
       />
 
       {/* Intro Section */}

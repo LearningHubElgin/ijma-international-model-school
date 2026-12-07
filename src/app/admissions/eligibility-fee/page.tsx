@@ -34,6 +34,7 @@ export default function EligibilityFeePage() {
           { label: 'Admissions', href: '/admissions' },
           { label: 'Eligibility & Fee' },
         ]}
+        bgImage="/assets/ijma/photos/pre-primary-smart-classroom.jpg"
       />
 
       {/* Age Eligibility Section */}

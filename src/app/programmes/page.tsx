@@ -26,6 +26,7 @@ export default function ProgrammesOverviewPage() {
         title="Our Programmes"
         badge="Nurturing Every Milestone"
         breadcrumbs={[{ label: 'Programmes' }]}
+        bgImage="/assets/ijma/photos/islamic-arabic-smart-class.jpg"
       />
 
       <Section bg="white">

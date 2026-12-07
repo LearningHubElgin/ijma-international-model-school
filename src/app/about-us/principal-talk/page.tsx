@@ -25,6 +25,7 @@ export default function PrincipalTalkPage() {
           { label: 'About Us', href: '/about-us' },
           { label: "Principal's Talk" },
         ]}
+        bgImage="/assets/ijma/photos/certificate-award-ceremony.jpg"
       />
 
       <Section bg="white" className="py-12 sm:py-16 lg:py-20">

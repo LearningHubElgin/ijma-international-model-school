@@ -24,6 +24,7 @@ export default function BlogArchivePage() {
         title="Our Educational Blog"
         badge="Insights & Advice"
         breadcrumbs={[{ label: 'Blog' }]}
+        bgImage="/assets/ijma/photos/Art-exibition.jpeg"
       />
 
       <Section bg="white">

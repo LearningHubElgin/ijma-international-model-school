@@ -61,6 +61,7 @@ export default function GeneralRulesPage() {
           { label: 'Campus Life', href: '/campus-life' },
           { label: 'General Rules' },
         ]}
+        bgImage="/assets/ijma/photos/primary-classroom-students.jpg"
       />
 
       {/* Key Highlights Strip */}

@@ -41,6 +41,7 @@ export default function ProspectusPage() {
         title="Prospectus (2026) & Handbill"
         badge="Official Admissions Brochures"
         breadcrumbs={[{ label: 'Prospectus (2026)' }]}
+        bgImage="/assets/ijma/photos/students-building-robot-car.jpg"
       />
 
       <Section bg="white" className="py-12 sm:py-16 lg:py-20">

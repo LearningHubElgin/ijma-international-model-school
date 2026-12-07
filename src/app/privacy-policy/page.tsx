@@ -18,6 +18,7 @@ export default function PrivacyPolicyPage() {
         title="Privacy Policy"
         badge="Legal & Transparency"
         breadcrumbs={[{ label: 'Privacy Policy' }]}
+        bgImage="/assets/ijma/photos/Kerate-session.jpeg"
       />
 
       <Section bg="white">
