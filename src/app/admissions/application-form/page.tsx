@@ -72,7 +72,7 @@ export default function ApplicationFormPage() {
           { label: 'Admissions', href: '/admissions' },
           { label: 'Application Form' },
         ]}
-        bgImage="/assets/ijma/photos/first-day-of-school-1.jpg"
+        bgImage="/assets/ijma/photos/Runnig-student-in-sports-meet-wide.jpg"
       />
 
       <Section bg="white">

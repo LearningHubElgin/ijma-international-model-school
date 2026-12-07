@@ -45,7 +45,7 @@ export default function AdmissionsPage() {
         title="Admissions 2024-25"
         badge="Join IJMA International Model School"
         breadcrumbs={[{ label: 'Admissions' }]}
-        bgImage="/assets/ijma/photos/first-day-of-school-2.jpg"
+        bgImage="/assets/ijma/photos/pre-primary-smart-classroom.jpg"
       />
 
       <Section bg="white">
