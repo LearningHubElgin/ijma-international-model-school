@@ -35,8 +35,8 @@ const server = http.createServer((req, res) => {
 
   let filePath = path.join(PUBLIC_DIR, reqPath);
 
-  // If requesting a clean route (e.g. /about-us), map to /about-us.html
-  if (!fs.existsSync(filePath) && fs.existsSync(filePath + '.html')) {
+  // If requesting a clean route (e.g. /about-us), prefer .html file even if a nested directory exists
+  if (fs.existsSync(filePath + '.html')) {
     filePath = filePath + '.html';
   } else if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) {
     filePath = path.join(filePath, 'index.html');
