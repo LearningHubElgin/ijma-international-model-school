@@ -44,7 +44,7 @@ export const siteConfig = {
 
   socials: {
     facebook: 'https://www.facebook.com/share/18pccq7TAw/',
-    instagram: 'https://www.instagram.com/ijmainternationalmodelschool/',
+    instagram: 'https://www.instagram.com/ijma.school?utm_source=qr&evlk=b3NvZDQ2NGEyYnlr',
     youtube: 'https://www.youtube.com/@ijma977',
   },
 
