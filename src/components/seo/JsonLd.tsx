@@ -8,9 +8,9 @@ export function JsonLd() {
     name: siteConfig.school.fullName,
     alternateName: siteConfig.school.name,
     description: siteConfig.school.description,
-    url: 'https://ijmaschool.com',
-    logo: 'https://ijmaschool.com/assets/ijma/photos/Logo.png',
-    image: 'https://ijmaschool.com/assets/ijma/photos/Runnig-student-in-sports-meet.jpg',
+    url: 'https://ijmaschool.org',
+    logo: 'https://ijmaschool.org/assets/ijma/photos/Logo.png',
+    image: 'https://ijmaschool.org/assets/ijma/photos/Runnig-student-in-sports-meet.jpg',
     telephone: siteConfig.contact.primaryPhone,
     email: siteConfig.contact.email,
     address: {

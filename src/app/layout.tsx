@@ -7,7 +7,7 @@ import { Footer } from '@/components/layout/Footer';
 import { JsonLd } from '@/components/seo/JsonLd';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ijmaschool.com'),
+  metadataBase: new URL('https://ijmaschool.org'),
   title: {
     default: `${siteConfig.school.fullName} | English Medium CBSE with Islamic Education`,
     template: `%s | ${siteConfig.school.name}`,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://ijmaschool.com',
+    url: 'https://ijmaschool.org',
     siteName: siteConfig.school.fullName,
     title: `${siteConfig.school.name} | Topsia, Kolkata`,
     description: siteConfig.school.description,
@@ -48,8 +48,14 @@ export const metadata: Metadata = {
     images: ['/assets/ijma/photos/Logo.png'],
   },
   icons: {
-    icon: '/assets/ijma/photos/Logo.png',
-    apple: '/assets/ijma/photos/Logo.png',
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon-48x48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/icon-96x96.png', sizes: '96x96', type: 'image/png' },
+      { url: '/icon-192x192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
 };
 
