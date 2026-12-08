@@ -43,3 +43,21 @@ start-chrome-debugger.ps1
 actual-website/
 public/actual-website/
 Ijma-School/.gitignore
+
+.env*.local
+
+# vercel / netlify
+.vercel
+.netlify
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# scratch / temp / local reference
+scratch/
+scratch_*
+start-chrome-debugger.ps1
+actual-website/
+public/actual-website/
+Ijma-School/.gitignore
