@@ -25,17 +25,21 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
 .env*.local
 
-# vercel
+# vercel / netlify
 .vercel
+.netlify
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
-# scratch / temp
+# scratch / temp / local reference
 scratch/
+scratch_*
 start-chrome-debugger.ps1
 actual-website/
 public/actual-website/
+Ijma-School/.gitignore
